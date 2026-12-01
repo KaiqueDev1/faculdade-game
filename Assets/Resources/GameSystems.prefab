@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000000000000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1000000000000002}
+  - component: {fileID: 1000000000000003}
+  - component: {fileID: 1000000000000004}
+  - component: {fileID: 1000000000000005}
+  m_Layer: 0
+  m_Name: GameSystems
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1000000000000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000000000000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1000000000000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3f7aef7b2662845be534827f47e948, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  startingLives: 3
+  maxLives: 9
+  gemsPerExtraLife: 50
+  gameOverDelay: 1.5
+--- !u!114 &1000000000000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9594116d51c99d4798c5c3d71f9cab2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mainMenuScene: MainMenu
+  gameOverScene: GameOver
+  victoryScene: Vitoria
+  levelScenes:
+  - Fase1
+  - Fase2
+  - Fase3
+  - Fase4
+  levelCompleteDelay: 2
+--- !u!114 &1000000000000005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce08f1106566d6439e8c1b0fc094b80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  effects:
+  - id: 0
+    clips:
+    - {fileID: 8300000, guid: f0f55401aacfe6d4888fca5ea4581d03, type: 3}
+    volume: 0.7
+  - id: 1
+    clips:
+    - {fileID: 8300000, guid: 94e0a05c1e0b38441960f56e2be479b4, type: 3}
+    volume: 0.5
+  - id: 2
+    clips:
+    - {fileID: 8300000, guid: a3a961d910c443f46b06a181ecd10f03, type: 3}
+    volume: 0.6
+  - id: 3
+    clips:
+    - {fileID: 8300000, guid: 86688455f2f6288449205350cb1e7a8f, type: 3}
+    volume: 0.9
+  - id: 4
+    clips:
+    - {fileID: 8300000, guid: 89576a0ea3425fa44a9eed8d17c096e2, type: 3}
+    volume: 0.9
+  - id: 5
+    clips:
+    - {fileID: 8300000, guid: 84554f0d20dc04346aed7d99edc3325d, type: 3}
+    volume: 0.9
+  - id: 6
+    clips:
+    - {fileID: 8300000, guid: 7f060a41e1a4e70439a1045e0629e4ef, type: 3}
+    volume: 0.9
+  - id: 7
+    clips:
+    - {fileID: 8300000, guid: 921fd0dd63464be4485e367577278876, type: 3}
+    volume: 0.8
+  - id: 8
+    clips:
+    - {fileID: 8300000, guid: 1130af88aecbdba49a004c88f9c3ae34, type: 3}
+    volume: 0.9
+  - id: 9
+    clips:
+    - {fileID: 8300000, guid: a543972192c8c6f40b697885a5143973, type: 3}
+    volume: 0.9
+  - id: 10
+    clips:
+    - {fileID: 8300000, guid: e9ab5ef6483c4444f80b39153768b31d, type: 3}
+    volume: 0.6
+  pitchVariation: 0.08
